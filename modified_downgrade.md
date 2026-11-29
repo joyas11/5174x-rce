@@ -50,6 +50,10 @@ To revert, run it again and choose `1` (STOCK).
 | 741 | 77,070,336 B | `3f7df795716f0408007f8461c81a242988910e782941961706b0b9507f5892f8` |
 | 740 | 86,769,664 B | `036da85c22cb99e9219c04599940d6e8bc14895359fee76002d720136dabd06f` |
 
+## Credits
+
+- [@skadewitcher-stack](https://github.com/skadewitcher-stack) — for the help.
+
 ## Disclaimer
 
 For your own hardware. Modifying / flashing firmware can brick the device — flash at your own risk.
