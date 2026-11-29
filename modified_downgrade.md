@@ -18,11 +18,13 @@ modem and bootloader stay stock.
 
 ## Downloads
 
-Two separate downloads — one per model. Each contains the full stock images, `system_mod.bin`,
-`flash_all_fastboot.bat` and `CHECKSUMS.md5`.
+Two separate downloads — one per model. Each zip contains the full stock images, `system_mod.bin`,
+`flash_all_fastboot.bat` and the checksum files.
 
-- **51740** — https://github.com/joyas11/5174x-rce/releases/tag/51740_downgrade+modified
-- **51741** — https://github.com/joyas11/5174x-rce/releases/tag/51741_downgrade+modified
+- **51740** — [download](https://github.com/joyas11/5174x-rce/releases/download/51740_downgrade%2Bunlocked/51740.28_S.flash.zip)
+- **51741** — [download](https://github.com/joyas11/5174x-rce/releases/download/51741_downgrade%2Bunlocked/51741_28_S.flash.zip)
+
+Release pages: [51740](https://github.com/joyas11/5174x-rce/releases/tag/51740_downgrade%2Bunlocked) · [51741](https://github.com/joyas11/5174x-rce/releases/tag/51741_downgrade%2Bunlocked)
 
 ## How to flash
 
@@ -50,6 +52,17 @@ stock <-> mod only, `fastboot flash system <img>` is enough.)
 | `system.bin` | Stock system image |
 | `system_mod.bin` | Modified system image (Router + ACS off + SSH) |
 | `boot.bin`, `qdsp.bin`, `abl.bin`, ... | Kernel, modem, bootloader, other partitions |
-| `CHECKSUMS.md5` | MD5 of every `.bin` |
 
 ## Checksums
+MD5: 51740.28_S.flash.zip 8e1eb1dd00a3f0db03266b5387e0172b system_mod.bin (740) cedda51081c49f40f7fb6e6f9102b04f system.bin (740) 4e2ea13e1af05a5643f21108a7bc8c0c 51741_28_S.flash.zip c82f39d530b44e597943647129dd1bc5 system_mod.bin (741) dddba3571d14982c9bf452e1da410c1a system.bin (741) 7f0efbfb4d14ad26a474f8bc81e1fc31
+
+SHA-256: 51740.28_S.flash.zip d90b2e01b62d8062ee387e62511de097fc55e58d1fddf7d53930ef74cad2156a system_mod.bin (740) 036da85c22cb99e9219c04599940d6e8bc14895359fee76002d720136dabd06f 51741_28_S.flash.zip 7f6ae0daa60dcaaf90021f18edab6bf5528b5e3c4336c8548c3d19af3f764ff7 system_mod.bin (741) 3f7df795716f0408007f8461c81a242988910e782941961706b0b9507f5892f8
+
+## Credits
+
+- [@skadewitcher-stack](https://github.com/skadewitcher-stack) — for the help.
+
+## Disclaimer
+
+For your own hardware. Modifying / flashing firmware can brick the device — flash at your own risk.
+The modified image keeps the stock image intact so you can roll back.
