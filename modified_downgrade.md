@@ -11,7 +11,7 @@
 - **ACS / TR-069 disabled** — no call-home to Jio's ACS server.
 - **SSH** — dropbear on the LAN, login `root` / `wikiforce` (TCP 22, LAN side only).
 
-Nothing else is changed: kernel, modem, bootloader and the eSIM/pSIM are untouched.
+Nothing else is changed: kernel, modem, bootloader are untouched.
 
 ## Downloads
 
