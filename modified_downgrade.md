@@ -1,6 +1,6 @@
 # JODU5174x — Downgrade + Modified firmware
 
-**JODU51740** and **JODU51741**, each with a modified
+**51740** and **51741**, each with a modified
 `system` image.
 
 > ⚠️ **740 and 741 images are NOT interchangeable — flash the file for your exact model.**
@@ -18,8 +18,8 @@ Nothing else is changed: kernel, modem, bootloader and the eSIM/pSIM are untouch
 Two separate downloads — one per model. Each contains the stock images, `system_mod.bin`, and its own
 `flash_all_fastboot.bat`.
 
-- **JODU51740 (740)** — https://gofile.io/d/qXmFXZ9y
-- **JODU51741 (741)** — https://gofile.io/d/aYb4PgGw
+- **51740** — https://gofile.io/d/qXmFXZ9y
+- **51741** — https://gofile.io/d/aYb4PgGw
 
 ## How to flash
 
