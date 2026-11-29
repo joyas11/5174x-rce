@@ -21,8 +21,8 @@ modem and bootloader stay stock.
 Two separate downloads — one per model. Each zip contains the full stock images, `system_mod.bin`,
 `flash_all_fastboot.bat` and the checksum files.
 
-- **51740** — [download](https://github.com/joyas11/5174x-rce/releases/download/51740_downgrade%2Bunlocked/51740.28_S.flash.zip)
-- **51741** — [download](https://github.com/joyas11/5174x-rce/releases/download/51741_downgrade%2Bunlocked/51741_28_S.flash.zip)
+- **51740** — [download](https://github.com/joyas11/5174x-rce/releases/download/51740_downgrade%2Bunlocked/51740.28_S.flash.zi)
+- **51741** — [download](https://github.com/joyas11/5174x-rce/releases/download/51741_downgrade_mod/51741_28_S.flash.zip)
 
 Release pages: [51740](https://github.com/joyas11/5174x-rce/releases/tag/51740_downgrade%2Bunlocked) · [51741](https://github.com/joyas11/5174x-rce/releases/tag/51741_downgrade%2Bunlocked)
 
