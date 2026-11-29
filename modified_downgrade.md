@@ -1,7 +1,7 @@
 # JODU5174x — Downgrade + Modified firmware
 
 Firmware for the **JODU51740** and **JODU51741**, with a modified
-`system` image that unlocks the device.
+`system` image.
 
 > ⚠️ **740 and 741 images are NOT interchangeable — flash the file for your exact model.**
 
