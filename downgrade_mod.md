@@ -59,8 +59,6 @@ This is a full firmware restore, not a system-only patch. Only the `system` part
 | `system_mod.bin` (741) | `56cc59f0087707687c9912b2ed760048` | `295765ae0b86df8335eabb62a89b57e88dcbcf903af3a0dbbb975dd361e0a86a` |
 | `system.bin` (741) | `7f0efbfb4d14ad26a474f8bc81e1fc31` | `9843ff41e7a57f6bc8307f53a7aa38359d6527af56a8806811b8f05e0ccfce4b` |
 
-Archive hashes are for the zips exactly as built; renaming them does not change the hash. Re-zipping (e.g. to change the internal folder name) will change it — re-hash in that case.
-
 ## Credits
 
 - [@skadewitcher-stack](https://github.com/skadewitcher-stack) — for the help.
