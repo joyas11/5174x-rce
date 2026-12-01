@@ -7,7 +7,7 @@ This is the complete REL 28_S firmware, so flashing it does two things at once: 
 > ⚠️ **740 and 741 images are NOT interchangeable — flash the file for your exact model.**
 > **Flashing the wrong model's firmware overwrites its per-model-signed bootloaders and will permanently brick the device — it drops to EDL with no fastboot and no recovery.** Never cross-flash 740 / 741.
 
-## What the MODIFIED image does
+## What the MODIFIED system does
 
 - **Router mode, permanent** — always boots as a LAN router with IPv4 (no Bridge / EoGRE / IP-passthrough), enforced at boot and at runtime.
 - **ACS / TR-069 disabled** — no call-home to Jio's ACS server.
